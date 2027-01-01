@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Mutaal Imran — AI, mobile and useful tools">
+  <defs><radialGradient id="halo"><stop stop-color="#0f766e" stop-opacity=".22"/><stop offset="1" stop-color="#0f766e" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="320" fill="#f5efe0"/>
+  <path d="M0 20H1200M0 300H1200" stroke="#101827" stroke-opacity=".16"/>
+  <text x="58" y="58" font-family="monospace" font-size="12" letter-spacing="3" fill="#0f766e">BUILDER · AI / MOBILE / USEFUL TOOLS</text>
+  <text x="58" y="190" font-family="Georgia,serif" font-size="126" font-weight="700" letter-spacing="-5" fill="#101827">MUTAAL</text>
+  <text x="62" y="236" font-family="monospace" font-size="13" letter-spacing="2" fill="#334155">MUTAAL IMRAN · SOFTWARE THAT HELPS PEOPLE</text>
+  <ellipse cx="1032" cy="158" rx="148" ry="128" fill="url(#halo)"><animate attributeName="rx" values="130;158;130" dur="12s" repeatCount="indefinite"/><animate attributeName="ry" values="112;140;112" dur="12s" repeatCount="indefinite"/></ellipse>
+  <g transform="translate(1030 157)"><path fill="#0f766e" fill-opacity=".88" stroke="#101827" stroke-width="1.5"><animate attributeName="d" dur="14s" repeatCount="indefinite" values="M0 -82C45 -82 82 -45 82 0C82 45 45 82 0 82C-45 82 -82 45 -82 0C-82 -45 -45 -82 0 -82Z;M0 -82C12 -82 82 -12 82 0C82 12 12 82 0 82C-12 82 -82 12 -82 0C-82 -12 -12 -82 0 -82Z;M0 -82C64 -82 82 -64 82 0C82 64 64 82 0 82C-64 82 -82 64 -82 0C-82 -64 -64 -82 0 -82Z;M0 -82C30 -58 82 -30 82 0C82 30 30 58 0 82C-30 58 -82 30 -82 0C-82 -30 -30 -58 0 -82Z;M0 -82C45 -82 82 -45 82 0C82 45 45 82 0 82C-45 82 -82 45 -82 0C-82 -45 -45 -82 0 -82Z"/></path>
+  <circle r="100" fill="none" stroke="#d62828" stroke-opacity=".65" stroke-dasharray="2 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="70s" repeatCount="indefinite"/></circle></g>
+  <text x="1140" y="278" text-anchor="end" font-family="monospace" font-size="11" letter-spacing="2" fill="#0f766e">PROFILE / 2027</text>
+</svg>
